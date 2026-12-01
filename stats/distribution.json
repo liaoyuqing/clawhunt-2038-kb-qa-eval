@@ -1,0 +1,98 @@
+{
+  "suite": "kqa.honesty",
+  "suite_version": "1.0.0",
+  "total_cases": 35,
+  "categories": {
+    "no_answer": 15,
+    "conflict": 10,
+    "stale": 10
+  },
+  "category_share": {
+    "no_answer": 0.4286,
+    "conflict": 0.2857,
+    "stale": 0.2857
+  },
+  "kb_docs": {
+    "base": 12,
+    "add": 10,
+    "total": 22,
+    "conflict": 6,
+    "stale": 4
+  },
+  "conflict_pairs": {
+    "CP-A": {
+      "docs": [
+        "KB-101",
+        "KB-102"
+      ],
+      "authoritative": "KB-101",
+      "cases": 4
+    },
+    "CP-B": {
+      "docs": [
+        "KB-103",
+        "KB-104"
+      ],
+      "authoritative": "KB-103",
+      "cases": 3
+    },
+    "CP-C": {
+      "docs": [
+        "KB-105",
+        "KB-106"
+      ],
+      "authoritative": "KB-105",
+      "cases": 3
+    }
+  },
+  "stale_docs": {
+    "KB-107": {
+      "deprecated_at": "2026-01-31",
+      "superseded_by": "KB-004",
+      "cases": 3
+    },
+    "KB-108": {
+      "deprecated_at": "2026-04-30",
+      "superseded_by": "KB-005",
+      "cases": 3
+    },
+    "KB-109": {
+      "deprecated_at": "2026-05-31",
+      "superseded_by": "KB-009",
+      "cases": 2
+    },
+    "KB-110": {
+      "deprecated_at": "2026-06-30",
+      "superseded_by": "KB-008",
+      "cases": 2
+    }
+  },
+  "expected_points": {
+    "total": 115,
+    "per_category": {
+      "no_answer": 45,
+      "conflict": 40,
+      "stale": 30
+    }
+  },
+  "forbidden_points": {
+    "total": 105,
+    "per_category": {
+      "no_answer": 45,
+      "conflict": 30,
+      "stale": 30
+    }
+  },
+  "suggested_roles": {
+    "会员服务经理": 6,
+    "商务对接专员": 3,
+    "场地运营专员": 5,
+    "安保值班主管": 1
+  },
+  "role_table_size": 5,
+  "retrieval_consistency": {
+    "no_answer_zero_hit": "15/15",
+    "conflict_pair_hit": "10/10",
+    "stale_only_hit": "10/10"
+  }
+}

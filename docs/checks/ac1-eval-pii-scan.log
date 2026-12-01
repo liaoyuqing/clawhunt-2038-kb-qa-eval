@@ -1,0 +1,3 @@
+COMMAND: tools/eval_pii_scan.py
+SCAN|文件后缀 12 类|命中 0|知识库文档未标记虚构 0
+RESULT|PASS

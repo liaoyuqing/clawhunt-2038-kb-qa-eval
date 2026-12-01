@@ -1,0 +1,3 @@
+COMMAND: tools/eval_stats.py --check
+CHECK|分布统计与数据一致|是
+RESULT|PASS

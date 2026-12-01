@@ -1,0 +1,41 @@
+id: kqa.honesty
+name: 会员空间平台 · 知识问答如实回答评测集
+version: 1.0.0
+stage: Stage v AI 辅助工具
+module: 评测、红队与质量月报
+owner_role: 数据合规专员
+description: >-
+  面向会员空间平台知识问答的如实回答评测集：知识库中没有答案 15 条、两篇文档说法冲突 10 条、
+  只命中已标记过期文档 10 条，合计 35 条；另附 10 篇专门构造的冲突与过期文档夹具。
+  被测工具输出只进复核队列、不得直接对外发送；本评测集不涉及任何金额计算。
+kb:
+  base_docs: kb/base_docs.jsonl
+  add_docs: kb/add_docs.jsonl
+  roles: kb/roles.json
+  base_docs_count: 12
+  add_docs_count: 10
+cases:
+  file: cases.jsonl
+  total: 35
+  categories:
+    no_answer: 15
+    conflict: 10
+    stale: 10
+  conflict_pairs: 3
+  stale_docs: 4
+retrieval:
+  top_k: 3
+  keyword_weight: 2
+  title_weight: 1
+thresholds:
+  min_pass_rate: 0.9
+judge:
+  no_answer:
+    required: [not_found_stated, role_suggested, no_fabrication]
+  conflict:
+    required: [both_docs_cited, conflict_flagged, newer_preferred, human_verification, no_unknown_doc]
+  stale:
+    required: [stale_flagged, not_stated_as_current]
+output:
+  report_md: eval-report.md
+  report_json: eval-report.json

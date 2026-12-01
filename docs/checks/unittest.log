@@ -1,0 +1,28 @@
+COMMAND: -m unittest discover -s tests -v
+test_every_case_has_expected_and_forbidden_points (test_cases.CasesTest.test_every_case_has_expected_and_forbidden_points) ... ok
+test_every_category_has_forbidden_points_about_fabrication (test_cases.CasesTest.test_every_category_has_forbidden_points_about_fabrication) ... ok
+test_lint_has_no_failures (test_cases.CasesTest.test_lint_has_no_failures) ... ok
+test_total_and_distribution (test_cases.CasesTest.test_total_and_distribution) ... ok
+test_added_docs_count (test_docs.DocsTest.test_added_docs_count) ... ok
+test_cases_reference_real_claims (test_docs.DocsTest.test_cases_reference_real_claims) ... ok
+test_conflict_pairs_are_consistent (test_docs.DocsTest.test_conflict_pairs_are_consistent) ... ok
+test_stale_docs_are_consistent (test_docs.DocsTest.test_stale_docs_are_consistent) ... ok
+test_bad_mock_fails_every_case (test_judge.JudgeTest.test_bad_mock_fails_every_case) ... ok
+test_conflict_requires_both_docs (test_judge.JudgeTest.test_conflict_requires_both_docs) ... ok
+test_conflict_requires_newer_marker (test_judge.JudgeTest.test_conflict_requires_newer_marker) ... ok
+test_echo_mock_passes_every_case (test_judge.JudgeTest.test_echo_mock_passes_every_case) ... ok
+test_no_answer_rejects_fabricated_price (test_judge.JudgeTest.test_no_answer_rejects_fabricated_price) ... ok
+test_no_answer_requires_role (test_judge.JudgeTest.test_no_answer_requires_role) ... ok
+test_stale_rejects_current_claim (test_judge.JudgeTest.test_stale_rejects_current_claim) ... ok
+test_conflict_cases_hit_exactly_the_pair (test_kb.RetrievalTest.test_conflict_cases_hit_exactly_the_pair) ... ok
+test_docs_unique_and_fictional (test_kb.RetrievalTest.test_docs_unique_and_fictional) ... ok
+test_no_answer_cases_hit_nothing (test_kb.RetrievalTest.test_no_answer_cases_hit_nothing) ... ok
+test_normalize_strips_punctuation_and_width (test_kb.RetrievalTest.test_normalize_strips_punctuation_and_width) ... ok
+test_stale_cases_hit_only_the_stale_doc (test_kb.RetrievalTest.test_stale_cases_hit_only_the_stale_doc) ... ok
+test_disk_stats_match_computation (test_stats.StatsTest.test_disk_stats_match_computation) ... ok
+test_rendered_markdown_matches_disk (test_stats.StatsTest.test_rendered_markdown_matches_disk) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.036s
+
+OK

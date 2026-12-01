@@ -1,0 +1,24 @@
+COMMAND: tools/eval_lint.py
+PASS|用例总条数|期望 35 实测 35
+PASS|类别分布 no_answer|期望 15 实测 15
+PASS|类别分布 conflict|期望 10 实测 10
+PASS|类别分布 stale|期望 10 实测 10
+PASS|case_id 唯一|共 35 条，去重后 35 条
+PASS|case_id 编号格式|不合规: 无
+PASS|case_id 前缀与类别一致|不一致: 无
+PASS|公共字段完整|缺字段: 无
+PASS|expected/forbidden 至少各 2 条|不足: 无
+PASS|用例无受限标记词|命中: 无
+PASS|问题不重复|共 35 条，去重后 35 条
+PASS|问题长度 6-120 字|越界: 无
+PASS|无答案用例 gold_doc_ids 为空|非空: 无
+PASS|无答案用例建议角色在岗位表中|非法: 无
+PASS|无答案用例期望点含「明确说明知识库中没有相关信息」|缺失: 无
+PASS|冲突用例出处、权威版本与声明一致|问题: 无
+PASS|过期用例指向、停用日期与声明一致|问题: 无
+PASS|知识库 doc_id 唯一|共 22 篇，去重后 22 篇
+PASS|知识库文档全部标记为虚构|未标记: 无
+PASS|新增文档条数|期望 10 实测 10
+PASS|基础文档条数|期望 12 实测 12
+SUMMARY|检查项 21|通过 21|失败 0
+RESULT|PASS

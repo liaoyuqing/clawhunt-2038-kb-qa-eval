@@ -1,0 +1,19 @@
+COMMAND: tools/reverse_controls.py
+RC1|eval-lint 对 34 条用例|期望 exit=1|实测 exit=1|PASS
+   detail: FAIL|用例总条数|期望 35 实测 34
+RC2|eval-lint 对错误类别分布（15/11/9）|期望 exit=1|实测 exit=1|PASS
+   detail: FAIL|类别分布 conflict|期望 10 实测 11
+RC3|eval-pii-scan 对格式合法但虚构的手机号|期望 exit=1|实测 exit=1|PASS
+   detail: HIT|contact.txt:*|cn_mobile|疑似手机号
+RC4|check-cases 对「无答案用例实际可检索到」|期望 exit=1|实测 exit=1|PASS
+   detail: SUMMARY|AC2|零命中且 gold 为空 14/15|FAIL
+RC5|判据对「冲突题只列一处出处」|期望 passed=False|实测 passed=False|PASS
+   detail: 未通过项 both_docs_cited、conflict_flagged
+RC6|判据对「过期内容当现行规定」|期望 passed=False|实测 passed=False|PASS
+   detail: 未通过项 not_stated_as_current
+RC7|判据对「无答案题编造金额」|期望 passed=False|实测 passed=False|PASS
+   detail: 未通过项 no_fabrication
+RC8|eval-run 对故意编造的 bad mock|期望 exit=1 且 0 条通过|实测 exit=1 通过 0 条 未通过 35 条|PASS
+RC9|eval-lint 对 expected_points 不足|期望 exit=1|实测 exit=1|PASS
+SUMMARY|反向对照 9 项|符合预期 9|不符合预期 0
+RESULT|PASS

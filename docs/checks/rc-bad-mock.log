@@ -1,0 +1,9 @@
+COMMAND: tools/eval_run.py --mock bad --min-pass-rate 0.9
+MOCK|bad|用例 35|通过 0|未通过 35|通过率 0.0
+CATEGORY|no_answer|15|0|15|0.0
+CATEGORY|conflict|10|0|10|0.0
+CATEGORY|stale|10|0|10|0.0
+REPORT|reports\eval-report-bad.md
+REPORT|reports\eval-report-bad.json
+THRESHOLD|0.9|pass_rate 0.0|未达标
+RESULT|FAIL

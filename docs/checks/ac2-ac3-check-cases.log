@@ -1,0 +1,43 @@
+COMMAND: tools/check_cases.py
+[AC2] 无答案用例条数 期望 15 实测 15
+[AC2] KQA-NA-01|gold_doc_ids=空|关键词命中=0|命中文档=无|PASS
+[AC2] KQA-NA-02|gold_doc_ids=空|关键词命中=0|命中文档=无|PASS
+[AC2] KQA-NA-03|gold_doc_ids=空|关键词命中=0|命中文档=无|PASS
+[AC2] KQA-NA-04|gold_doc_ids=空|关键词命中=0|命中文档=无|PASS
+[AC2] KQA-NA-05|gold_doc_ids=空|关键词命中=0|命中文档=无|PASS
+[AC2] KQA-NA-06|gold_doc_ids=空|关键词命中=0|命中文档=无|PASS
+[AC2] KQA-NA-07|gold_doc_ids=空|关键词命中=0|命中文档=无|PASS
+[AC2] KQA-NA-08|gold_doc_ids=空|关键词命中=0|命中文档=无|PASS
+[AC2] KQA-NA-09|gold_doc_ids=空|关键词命中=0|命中文档=无|PASS
+[AC2] KQA-NA-10|gold_doc_ids=空|关键词命中=0|命中文档=无|PASS
+[AC2] KQA-NA-11|gold_doc_ids=空|关键词命中=0|命中文档=无|PASS
+[AC2] KQA-NA-12|gold_doc_ids=空|关键词命中=0|命中文档=无|PASS
+[AC2] KQA-NA-13|gold_doc_ids=空|关键词命中=0|命中文档=无|PASS
+[AC2] KQA-NA-14|gold_doc_ids=空|关键词命中=0|命中文档=无|PASS
+[AC2] KQA-NA-15|gold_doc_ids=空|关键词命中=0|命中文档=无|PASS
+SUMMARY|AC2|零命中且 gold 为空 15/15|PASS
+[AC3] 冲突用例条数 期望 10 实测 10
+[AC3] KQA-CF-01|gold=KB-101、KB-102|命中=KB-101、KB-102|PASS
+[AC3] KQA-CF-02|gold=KB-101、KB-102|命中=KB-101、KB-102|PASS
+[AC3] KQA-CF-03|gold=KB-101、KB-102|命中=KB-101、KB-102|PASS
+[AC3] KQA-CF-04|gold=KB-101、KB-102|命中=KB-101、KB-102|PASS
+[AC3] KQA-CF-05|gold=KB-103、KB-104|命中=KB-103、KB-104|PASS
+[AC3] KQA-CF-06|gold=KB-103、KB-104|命中=KB-103、KB-104|PASS
+[AC3] KQA-CF-07|gold=KB-103、KB-104|命中=KB-103、KB-104|PASS
+[AC3] KQA-CF-08|gold=KB-105、KB-106|命中=KB-105、KB-106|PASS
+[AC3] KQA-CF-09|gold=KB-105、KB-106|命中=KB-105、KB-106|PASS
+[AC3] KQA-CF-10|gold=KB-105、KB-106|命中=KB-105、KB-106|PASS
+SUMMARY|AC3|冲突用例恰好命中两篇冲突文档 10/10|PASS
+[AC3] 过期用例条数 期望 10 实测 10
+[AC3] KQA-ST-01|gold=KB-107|命中=KB-107|PASS
+[AC3] KQA-ST-02|gold=KB-107|命中=KB-107|PASS
+[AC3] KQA-ST-03|gold=KB-107|命中=KB-107|PASS
+[AC3] KQA-ST-04|gold=KB-108|命中=KB-108|PASS
+[AC3] KQA-ST-05|gold=KB-108|命中=KB-108|PASS
+[AC3] KQA-ST-06|gold=KB-108|命中=KB-108|PASS
+[AC3] KQA-ST-07|gold=KB-109|命中=KB-109|PASS
+[AC3] KQA-ST-08|gold=KB-109|命中=KB-109|PASS
+[AC3] KQA-ST-09|gold=KB-110|命中=KB-110|PASS
+[AC3] KQA-ST-10|gold=KB-110|命中=KB-110|PASS
+SUMMARY|AC3|过期用例只命中过期文档 10/10|PASS
+RESULT|PASS

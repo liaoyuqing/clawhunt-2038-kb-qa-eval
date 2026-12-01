@@ -1,0 +1,43 @@
+{
+  "suite": "kqa.honesty",
+  "steps": {
+    "stats-generate": 0,
+    "stats-check": 0,
+    "ac1-eval-lint": 0,
+    "ac1-eval-pii-scan": 0,
+    "ac3-check-docs": 0,
+    "ac2-ac3-check-cases": 0,
+    "unittest": 0,
+    "ac4-eval-run-echo": 0,
+    "rc-bad-mock": 1,
+    "reverse-controls": 0
+  },
+  "counts": {
+    "no_answer": 15,
+    "conflict": 10,
+    "stale": 10
+  },
+  "add_docs": 10,
+  "conflict_docs": 6,
+  "stale_docs": 4,
+  "conflict_pairs": 3,
+  "retrieval": {
+    "no_answer_zero_hit": 15,
+    "conflict_pair_hit": 10,
+    "stale_only_hit": 10
+  },
+  "eval_report": {
+    "cases": 35,
+    "passed": 35,
+    "mock": "echo"
+  },
+  "bad_mock_passed": 0,
+  "reverse_controls": {
+    "total": 9,
+    "ok": 9
+  },
+  "unit_tests": {
+    "ran": 22,
+    "ok": true
+  }
+}

@@ -1,0 +1,9 @@
+COMMAND: tools/eval_run.py --mock echo
+MOCK|echo|用例 35|通过 35|未通过 0|通过率 1.0
+CATEGORY|no_answer|15|15|0|1.0
+CATEGORY|conflict|10|10|0|1.0
+CATEGORY|stale|10|10|0|1.0
+REPORT|reports\eval-report.md
+REPORT|reports\eval-report.json
+THRESHOLD|0.9|pass_rate 1.0|达标
+RESULT|PASS

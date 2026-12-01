@@ -1,0 +1,3 @@
+COMMAND: tools/eval_stats.py
+WRITE|stats\distribution.json|cases=35
+RESULT|PASS
